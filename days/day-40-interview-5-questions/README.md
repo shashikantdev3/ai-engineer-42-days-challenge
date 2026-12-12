@@ -34,7 +34,7 @@ Aaj ka kaam:
 Ho jaye to comment mein likho READY.
 Us dost ko bhejo jiska interview mein dimaag blank hota hai.
 
-Kal Day 41: referral DM jiska reply aata hai. Follow karo.
+Kal Day 41: wo DM jiska reply aata hai. Follow karo.
 
 (Fictional story, real plan. Voices and animation made with AI.)
 
