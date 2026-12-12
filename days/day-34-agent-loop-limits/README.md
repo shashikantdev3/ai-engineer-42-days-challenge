@@ -56,6 +56,19 @@ for step in range(5):
     log.info(f"{step}: {r}")
 ```
 
+## Bonus: Geminid raat ka best ghanta (`geminid_check.py`)
+
+Trend bonus reel (Geminid meteor shower, 13 and 14 Dec 2026). Same idea as today: a tool, a loop and brakes, but no LLM. The rule is clear (badal 30% se kam), so this is a workflow, not an agent (Day 29).
+
+- Tool: one `requests.get` to the free Open-Meteo forecast API (`hourly=cloud_cover`, `timezone=Asia/Kolkata`, no key for non-commercial use).
+- Loop: 11 PM to 4 AM, one `[log]` line per hour.
+- Brakes: `timeout=10` and `MAX_STEPS = 6`.
+- Output: the clear hour closest to 2 AM, when the Geminid radiant is highest in India.
+
+Run it: `pip install requests`, change `LAT, LON` to your city, then `python geminid_check.py`. A forecast is an estimate: run it again on the night. 30% and 6 steps are example values.
+
+Aaj ka kaam: apne sheher ka best ghanta comment mein likho (TAARE).
+
 Sirf sample ya public data. Never put real company documents or API keys in a public repo.
 
 *(Lala Infotech and the characters are fictional. Voices and animation made with AI.)*
